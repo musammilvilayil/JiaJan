@@ -1,0 +1,250 @@
+{
+ "title": "JiaJan: choose the visual world",
+ "question": "Roll thannathu 'The Nadumuttam' aanu. Ithu edukkaam, vere onnu edukkaam, allenkil re-roll.",
+ "options": [
+  {
+   "id": "assigned",
+   "kind": "assigned",
+   "label": "The Nadumuttam",
+   "kicker": "THE ROLL",
+   "lineage": "the open-to-sky courtyard at the heart of a Kerala house",
+   "thesis": "Nature In Home, taken at its word: the shop is the courtyard of the house, and every jar and bar stands on its red-oxide floor in the light that falls in.",
+   "palette": [
+    "#8a2a1e",
+    "#4f150f",
+    "#3b2417",
+    "#e8e4dc",
+    "#2c3aa8"
+   ],
+   "materials": [
+    "polished red-oxide floor with reflections",
+    "teak pillars and the thinnai ledge",
+    "lime-washed walls",
+    "monsoon rain through the opening"
+   ],
+   "viewport": "Seen from the veranda: a square of daylight falls on the glossy red floor, the five tint jars stand in it with their reflections, the logo and 'Nature in Home' sit on the lime wall above, and tapping a jar steps it into the light with its name, price and Add button on a round lid label.",
+   "risk": "Can drift into a Kerala resort brochure if the courtyard upstages the jars; the products must stay large and in the light.",
+   "raised": [
+    {
+     "from": "challenger-passport",
+     "raise": "Every fact gets its own printed space on the round lid label; an unconfirmed price leaves that space empty and says Ask."
+    },
+    {
+     "from": "challenger-doujin",
+     "raise": "Whatever you add gets the JiaJan gold ring drawn around it, in place, and it is still ringed when you come back."
+    },
+    {
+     "from": "challenger-phosphor",
+     "raise": "One text face does all the reading work; hierarchy comes from size and case, never from extra fonts."
+    },
+    {
+     "from": "challenger-bbs",
+     "raise": "Products are numbered the way the posters number them, 01\\05 and 02\\04, and that numbered list is the navigation."
+    },
+    {
+     "from": "challenger-chromatophore",
+     "raise": "Each tint is shown as a swipe on skin, sampled from its own jar photo, not as a flat chip."
+    },
+    {
+     "from": "challenger-brine",
+     "raise": "Every product's facts sit in the same band, always in one order: weight, price, shelf life, how to use."
+    }
+   ],
+   "html": "D:/Users/vilay/Documents/web work/jiajan/.impeccable/decision/assigned.html"
+  },
+  {
+   "id": "model-pick",
+   "kind": "pick",
+   "label": "Satin Drapes",
+   "kicker": "IMPECCABLE’S PICK",
+   "lineage": "JiaJan's own poster backdrops",
+   "thesis": "Each product owns a full-screen satin colour field, the one its poster was shot on, and the page changes cloth as you scroll.",
+   "palette": [
+    "#6d6a3a",
+    "#a4553a",
+    "#4b2c9e",
+    "#2b2b2d",
+    "#e7a3ad",
+    "#7a1d1d"
+   ],
+   "materials": [
+    "draped satin folds",
+    "gold lids catching light",
+    "script taglines from the posters"
+   ],
+   "viewport": "Redwood on oxblood satin fills the screen, the jar huge in the centre, its script tagline above and the Add button on the fold below.",
+   "risk": "Closest to the posters people already saw on Instagram; it can read as the carousel made bigger, and most runs for a cosmetics brand land near it.",
+   "html": "D:/Users/vilay/Documents/web work/jiajan/.impeccable/decision/pick.html"
+  },
+  {
+   "id": "challenger-passport",
+   "kind": "challenger",
+   "catalogId": "vernacular-ephemera-well-traveled-passport",
+   "label": "Well-traveled Passport",
+   "verdict": "declined",
+   "lineage": "visa pages and entry stamps",
+   "thesis": "Products as stamps collected in a burgundy booklet.",
+   "palette": [
+    "#5a1426",
+    "#c9a24a",
+    "#e9d3d6",
+    "#cfe0cf"
+   ],
+   "materials": [
+    "guilloché security paper",
+    "rubber-stamp ink"
+   ],
+   "viewport": "A passport data page with Redwood as the photo.",
+   "risk": "Nobody buys a lip tint through a border.",
+   "case": "Fuses poorly: neither tints nor soaps have a journey to stamp, and buyers do not see themselves in it.",
+   "kept": "Each fact earns its own official space.",
+   "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-well-traveled-passport-hero.webp"
+  },
+  {
+   "id": "challenger-doujin",
+   "kind": "challenger",
+   "catalogId": "pop-culture-shelf-doujin-event-catalog",
+   "label": "Doujin Event Catalog",
+   "verdict": "declined",
+   "lineage": "convention circle catalogs",
+   "thesis": "The range as stamp-size cells you circle in biro.",
+   "palette": [
+    "#e9e6df",
+    "#1b1b1b",
+    "#d9432f"
+   ],
+   "materials": [
+    "newsprint",
+    "biro circles"
+   ],
+   "viewport": "A dense grid of nine cells, three circled.",
+   "risk": "Nine products cannot fill a catalog grid.",
+   "case": "Fuses poorly: the range is too small for density to mean anything.",
+   "kept": "Chosen items are marked in place and stay marked.",
+   "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-doujin-event-catalog-hero.webp"
+  },
+  {
+   "id": "challenger-phosphor",
+   "kind": "challenger",
+   "catalogId": "signals-instruments-phosphor-terminal-midnight",
+   "label": "Phosphor Terminal",
+   "verdict": "declined",
+   "lineage": "green-screen terminals",
+   "thesis": "The shop as a typed transcript.",
+   "palette": [
+    "#0b0f0b",
+    "#39ff6a",
+    "#1f7a3a"
+   ],
+   "materials": [
+    "curved glass",
+    "scanlines"
+   ],
+   "viewport": "A cursor asking which shade.",
+   "risk": "Erases the colour the products are about.",
+   "case": "Fuses poorly: a one-colour screen cannot show five reds.",
+   "kept": "One face, hierarchy by size and case.",
+   "hero": "https://impeccable.style/worlds/cards/signals-instruments-phosphor-terminal-midnight-hero.webp"
+  },
+  {
+   "id": "challenger-bbs",
+   "kind": "challenger",
+   "catalogId": "medium-native-ansi-bbs-nightboard",
+   "label": "ANSI Nightboard",
+   "verdict": "declined",
+   "lineage": "dial-up bulletin boards",
+   "thesis": "Numbered text menus in sixteen colours.",
+   "palette": [
+    "#000000",
+    "#00aaaa",
+    "#aa00aa",
+    "#ffffff"
+   ],
+   "materials": [
+    "block characters",
+    "box rules"
+   ],
+   "viewport": "A title screen pouring in line by line.",
+   "risk": "Reads as a joke on a handmade brand.",
+   "case": "Fuses poorly: block art cannot carry the jars or the herbs.",
+   "kept": "Numbered exits as navigation.",
+   "hero": "https://impeccable.style/worlds/cards/medium-native-ansi-bbs-nightboard-hero.webp"
+  },
+  {
+   "id": "challenger-chromatophore",
+   "kind": "challenger",
+   "catalogId": "reefs-bioluminescent-nocturnal-chromatophore-skin-language",
+   "label": "Chromatophore Skin",
+   "verdict": "declined",
+   "lineage": "cephalopod skin as a display",
+   "thesis": "Colour blooming across living skin.",
+   "palette": [
+    "#efe2d4",
+    "#8a3b2a",
+    "#2aa39a"
+   ],
+   "materials": [
+    "pigment cells",
+    "displacement shader"
+   ],
+   "viewport": "A skin field where the chosen tint spreads.",
+   "risk": "A squid is the wrong animal for a lip tint.",
+   "case": "Fuses partly for tints, not at all for soaps; buyers do not identify with it.",
+   "kept": "Colour shown on skin, not on chips.",
+   "hero": "https://impeccable.style/worlds/cards/reefs-bioluminescent-nocturnal-chromatophore-skin-language-hero.webp"
+  },
+  {
+   "id": "challenger-brine",
+   "kind": "challenger",
+   "catalogId": "food-fermentation-culinary-theater-pickling-brine-calendar",
+   "label": "Pickling Brine Calendar",
+   "verdict": "declined",
+   "lineage": "seasonal jar shelves",
+   "thesis": "Jars on shelf lines with banded labels and day counts.",
+   "palette": [
+    "#e7ecdf",
+    "#e46b5a",
+    "#8f1d3a",
+    "#a07a4a"
+   ],
+   "materials": [
+    "jar glass",
+    "kraft labels"
+   ],
+   "viewport": "A shelf of labelled jars in brine.",
+   "risk": "Cosmetics are not ferments, and it repeats the Mama Coco pantry.",
+   "case": "Fuses poorly: the brine and day-count grammar has nothing true to say about tints or soap.",
+   "kept": "The same banded label for every product.",
+   "hero": "https://impeccable.style/worlds/cards/food-fermentation-culinary-theater-pickling-brine-calendar-hero.webp"
+  }
+ ],
+ "reroll": {
+  "registers": [
+   "safer",
+   "bolder"
+  ]
+ },
+ "buildPath": {
+  "value": "code"
+ },
+ "canon": true,
+ "canonCard": {
+  "kind": "canon",
+  "label": "The category standard",
+  "thesis": "A handmade beauty shop as most of them look, done with full care.",
+  "palette": [
+   "#f4ece2",
+   "#2a1c16",
+   "#7e3122"
+  ],
+  "materials": [
+   "warm neutral ground",
+   "serif headlines",
+   "product photography in a grid"
+  ],
+  "viewport": "A headline and the jars photo, then a row of shade cards with Add buttons.",
+  "risk": "Looks like every other small cosmetics site, including the old JiaJan page.",
+  "html": "D:/Users/vilay/Documents/web work/jiajan/.impeccable/decision/canon.html"
+ },
+ "steer": true
+}

@@ -8,3 +8,4 @@ shots/
 .impeccable/review/
 .impeccable/mocks/
 .impeccable/questions/
+.impeccable/decision/*.log
