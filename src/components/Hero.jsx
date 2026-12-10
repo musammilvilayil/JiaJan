@@ -51,7 +51,7 @@ export function Hero() {
             preset="liquid"
             intro="bloom"
             captions={false}
-            cardHeight={phone ? 0.8 : 0.74}
+            cardHeight={phone ? 0.72 : 0.74}
             gap={phone ? 12 : 28}
             radius={phone ? 14 : 20}
             lensWidth={phone ? 1.25 : 0.82}

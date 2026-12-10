@@ -176,7 +176,7 @@
 
 .hero-bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(52% 44% at 50% 46%, rgb(255 206 160 / 0.2), transparent 72%), radial-gradient(120% 90% at 50% 40%, transparent 45%, rgb(14 3 6 / 0.7)), linear-gradient(rgb(26 7 12 / 0.5), rgb(26 7 12 / 0.36) 50%, rgb(26 7 12 / 0.78)); }
 /* Posters melt into the sides instead of being cut by the screen edge. */
-.hero-stage { height: 236px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
+.hero-stage { height: clamp(330px, 48dvh, 400px); -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
 .hero-line { display: flex; align-items: center; justify-content: center; gap: 18px; padding-inline: 16px; font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 2.6vw, 2.1rem); line-height: 1.2; color: #fbefe4; text-shadow: 0 2px 18px rgb(0 0 0 / 0.5); }
 .hero-line::before, .hero-line::after { content: ''; flex: 0 0 clamp(0px, 7vw, 88px); height: 1px; background: linear-gradient(90deg, transparent, #d9b36c); }
 .hero-line::after { background: linear-gradient(90deg, #d9b36c, transparent); }
