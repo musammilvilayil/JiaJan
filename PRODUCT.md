@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Same approach as the Mama Coco site, at the owner's request (4 December 2026): React, Vite, GSAP with ScrollTrigger, hand-written CSS, a static build. The cart ends in a WhatsApp message. No online payment.
+React, Vite, hand-written CSS, a static build (rebuilt as a classic minimal shop on 10 December 2026). The bag ends in a WhatsApp message. No online payment.
 
 ## Users
 

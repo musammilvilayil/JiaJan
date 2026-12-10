@@ -1,36 +1,26 @@
+import { readFileSync, mkdirSync, writeFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { ALL_ITEMS, HOUSE } from './src/atelier/catalog.js'
+import { HOUSE, PRODUCTS } from './src/data/catalog.js'
 
-function injectJsonLd() {
-  const graph = [
-    {
-      '@type': 'Organization',
-      name: HOUSE.brand,
-      slogan: HOUSE.motto,
-      address: [HOUSE.brand, ...HOUSE.addressLines].join(', '),
-      contactPoint: {
-        '@type': 'ContactPoint',
-        contactType: 'customer support',
-        telephone: HOUSE.phoneHref,
-      },
-    },
-    ...ALL_ITEMS.filter((item) => item.mrp !== null).map((item) => ({
-      '@type': 'Product',
-      name: item.type === 'tint' ? `${item.title} ${item.category}` : item.title,
-      description: item.tagline,
-      size: item.weight,
-      brand: { '@type': 'Brand', name: HOUSE.brand },
-      offers: {
-        '@type': 'Offer',
-        price: item.mrp,
-        priceCurrency: 'INR',
-      },
-    })),
-  ]
+// Search engines get one Product entry per size that has a printed price.
+function productData() {
+  const graph = PRODUCTS.flatMap((product) =>
+    product.variants
+      .filter((variant) => variant.price !== null)
+      .map((variant) => ({
+        '@type': 'Product',
+        name: product.kind === 'tint' ? `${product.name} ${product.type}` : product.name,
+        description: product.tagline,
+        size: variant.weight,
+        image: product.photo.src,
+        brand: { '@type': 'Brand', name: HOUSE.brand },
+        offers: { '@type': 'Offer', price: variant.price, priceCurrency: 'INR' },
+      })),
+  )
 
   return {
-    name: 'jiajan-jsonld',
+    name: 'jiajan-product-data',
     transformIndexHtml: () => [
       {
         tag: 'script',
@@ -42,20 +32,30 @@ function injectJsonLd() {
   }
 }
 
-export default defineConfig({
-  plugins: [react(), injectJsonLd()],
-  server: { port: 5190, strictPort: true },
-  build: {
-    assetsInlineLimit: 2048,
-    rolldownOptions: {
-      output: {
-        codeSplitting: {
-          groups: [
-            { name: 'motion-libs', test: /node_modules[\\/](gsap|lenis)/, priority: 15 },
-            { name: 'react-vendor', test: /node_modules[\\/](react|react-dom|scheduler)/, priority: 10 },
-          ],
-        },
-      },
+// A real HTML file for every page, so links work on any static host.
+function pageFiles() {
+  const name = (p) => (p.kind === 'tint' ? `${p.name} ${p.type}` : p.name)
+  const pages = [
+    ['shop', 'Shop'],
+    ...PRODUCTS.map((p) => [`product/${p.slug}`, name(p)]),
+  ]
+  return {
+    name: 'jiajan-page-files',
+    apply: 'build',
+    closeBundle() {
+      const html = readFileSync('dist/index.html', 'utf8')
+      for (const [path, title] of pages) {
+        mkdirSync(`dist/${path}`, { recursive: true })
+        writeFileSync(`dist/${path}/index.html`, html.replace(/<title>.*?<\/title>/, `<title>${title} · JiaJan</title>`))
+      }
+      writeFileSync('dist/404.html', html)
     },
-  },
+  }
+}
+
+export default defineConfig({
+  plugins: [react(), productData(), pageFiles()],
+  server: { port: 5190, strictPort: true },
+  // legacy/ keeps old copies of the site; do not scan their HTML.
+  optimizeDeps: { entries: ['index.html'] },
 })

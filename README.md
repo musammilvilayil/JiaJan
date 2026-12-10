@@ -1,8 +1,6 @@
 # JiaJan
 
-The shop site for JiaJan: herbal lip and cheek tints and herbal soaps, made by hand at home in Chelamattom, Perumbavoor. Visitors fill a basket and send the order as one WhatsApp message to 75588 88422. There is no online payment.
-
-The page is one day in a Kerala courtyard (nadumuttam), seen from the veranda: morning with the five tints, afternoon with the herbal trio, monsoon with the charcoal soap, and evening with the story and address.
+The shop for JiaJan: herbal lip and cheek tints and herbal soaps, made by hand in Chelamattom, Perumbavoor. Visitors fill a bag and send the order as one WhatsApp message to 75588 88422. There is no online payment.
 
 ## Run it
 
@@ -13,15 +11,25 @@ npm run build    # static site in dist/
 npm run lint
 ```
 
+## Pages
+
+- `/`: home, with featured products and the ranges.
+- `/shop` (`?c=tint`, `?c=soap`): all products with search and sort.
+- `/product/<name>`: one page for each of the nine products.
+
+The build writes a real HTML file for each page, so `dist/` can go on any static host at the domain root.
+
 ## Where things live
 
-- `src/data/products.js`: every product, with only what the labels and posters print. A price or shelf life that is not printed is `null`, and the site shows "Ask" with a WhatsApp link.
-- `src/data/site.js`: the WhatsApp number and the address.
-- `src/chapters/`: the four parts of the day. `src/ui/`: the beam and pillars, the lid label, the basket, the plants and the rain.
-- `public/img/`: product cutouts taken from the owner's posters (`jars/`, `soaps/`) and the logo (`brand/`). Each has a full-size and a `-sm` file.
-- `assets/posters/`: the owner's 14 posters, the source for every photo and claim.
-- `legacy/`: the page as it was before this redesign.
+- `src/data/catalog.js`: every product, price and the contact details.
+- `src/pages/`, `src/components/`: the pages and their parts.
+- `src/lib/`: router, bag, WhatsApp message.
+- `src/styles/`: `shop.css` and `pages.css`.
+- `src/components/Hero.jsx`: poster carousel (`FlexCarousel`, from React Bits); `PosterCard.jsx`: the card that turns over (`FlipCard`, from React Bits).
+- `public/img/`: `posters/` for the drifting wall on the home page (`src/components/DriftWall/`, from React Bits), product cut-outs, `scene/` photos cropped from the posters, and the logo.
+- `assets/posters/`: the owner's posters, the source for every photo and claim.
+- `legacy/`: earlier versions of the site.
 
 ## Changing a price
 
-Edit the product in `src/data/products.js`. Classic Red, Dusty Rose and Wild Ruby have `price: null` until JiaJan confirms their price; set a number and the site, the basket and the search-engine data all pick it up.
+Edit the product in `src/data/catalog.js`. A tint with `price: null` shows "Ask the price".
